@@ -1,6 +1,6 @@
 ---
 title: "Bintang yang Mendahului"
-post_date: "2026-12-13 06:00:00"
+post_date: "2026-12-03 06:00:00"
 post_excerpt: ""
 post_status: "publish"
 type: "post"

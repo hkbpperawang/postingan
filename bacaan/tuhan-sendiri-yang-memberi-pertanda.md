@@ -2,7 +2,7 @@
 title: "Tuhan Sendiri yang Memberi Pertanda"
 post_date: "2026-12-20 06:30:00"
 post_excerpt: "Nama Imanuel pertama kali diberikan kepada raja yang hatinya gemetar ketakutan. Renungan dari Yesaya 7:14 dan Matius 1:23 tentang Allah yang menyertai kita di tengah ancaman yang belum pergi."
-post_status: "publish"
+post_status: "schedule"
 type: "post"
 custom_fields:
   fifu_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tuhan-sendiri-yang-memberi-pertanda-14e6edb851a13e6ed6361e212d319b237753a1d23c251b383f32b6f522ed3d98.webp"
